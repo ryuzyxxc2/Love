@@ -5,11 +5,11 @@
 
 /* ==================== CONFIG (edit these) ==================== */
 const CONFIG = {
-  name: "LIKA",              // nama pacar / orang yang dituju
-  sender: "cowo mu",              // nama pengirim
-  date: "Hari ini",            // tanggal spesial
-  message: "makasih udah ada di hidupku. ♡", // pesan surat
-  closingMessage: "Selamat membaca surat kecil ini. Aku selalu di sini untuk kamu. ♡", // pesan penutup
+  name: "Alika",              // nama pacar / orang yang dituju
+  sender: "Abdul Cowo mu Ekhmmm",              // nama pengirim
+  date: "Hari yang mendung dan hujan ini",            // tanggal spesial
+  message: "makasih udah ada di hidupku, makasih udah mau cerita ke aku, makasih udah mau curhat ke aku juga. maaf kalo selama ini aku sering bikin kamu sedih tapi aku sayang banget kok sama kamu ♡", // pesan surat
+  closingMessage: "Selamat membaca surat kecil ini. Aku selalu di sini untuk kamu sayang. ♡", // pesan penutup
   colors: {
     primary: "#db2777",    // pink
     secondary: "#c084fc",  // purple
