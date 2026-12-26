@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6f7">
+  <meta name="description" content="Sebuah surat kecil dengan perasaan yang besar. Dibuat khusus untuk satu orang spesial.">
+  <title>surat kecil buat kamu 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>♡</span><span>✦</span><span>♡</span><span>✿</span><span>✧</span><span>♡</span><span>✦</span><span>♡</span></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Kembali ke awal"><span class="brand-mark">♡</span> a tiny love note</a>
+    <div class="top-actions">
+      <button class="icon-button music-toggle" type="button" aria-pressed="false" aria-label="Nyalakan musik">♫ <span>musik off</span></button>
+      <button class="icon-button replay-top" type="button" aria-label="Ulangi dari awal">↺</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="progress-wrap" aria-label="Progres cerita">
+      <div class="progress-label"><span id="progress-text">cerita kecil kita</span><span id="progress-count">01 / 04</span></div>
+      <div class="progress-track"><span id="progress-fill"></span></div>
+    </div>
+    <section class="page is-active" id="page-home" aria-labelledby="home-title">
+      <div class="hero card">
+        <div class="sticker sticker-star" aria-hidden="true">✦</div>
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="live-dot"></span> pesan spesial terdeteksi</span>
+          <h1 id="home-title">HALOOO <span class="recipient-name">[NAMA DIA]</span>!! <span class="cat-face">ฅ^•ﻌ•^ฅ</span></h1>
+          <p class="hero-subtitle">Ehhh, ada sesuatu nih buat kamu...<br>tapi jangan salting dulu ya!! <span class="tiny-heart">♡</span></p>
+          <div class="hero-note"><span>💌</span> 100% genuine feelings, 0% prank</div>
+          <button class="button button-primary pulse" id="start-button" type="button">Buka dulu dong <span>💗</span></button>
+        </div>
+        <button class="mascot hero-mascot" type="button" aria-label="Klik kelinci untuk kejutan kecil"><span class="bunny-ears">⌒⌒</span><span class="bunny-face">🐰</span><span class="mascot-caption">psst... klik aku!</span></button>
+        <span class="hero-spark spark-one" aria-hidden="true">✧</span><span class="hero-spark spark-two" aria-hidden="true">♡</span>
+        <div class="hero-bottom"><span>made with an unreasonable amount of courage</span><span>♡ 01</span></div>
+      </div>
+      <p class="microcopy">warning: terlalu banyak senyum bisa menyebabkan pipi pegal ✿</p>
+    </section>
+
+    <section class="page" id="page-letter" aria-labelledby="letter-title" hidden>
+      <div class="section-heading"><span class="eyebrow">chapter 02 · classified feelings</span><h2 id="letter-title">Ada surat buat kamu<span class="pink-dot">.</span></h2><p>Amplopnya malu-malu. Coba klik, deh.</p></div>
+      <div class="letter-stage">
+        <button class="envelope" id="envelope-button" type="button" aria-label="Buka amplop rahasia">
+          <span class="envelope-letter" aria-hidden="true"><span>♡</span></span><span class="envelope-flap" aria-hidden="true"></span><span class="envelope-front" aria-hidden="true"></span><span class="envelope-seal" aria-hidden="true">♡</span>
+        </button>
+        <span class="envelope-hint" id="envelope-hint">tap tap buat buka</span>
+      </div>
+      <article class="letter-card" id="letter-card" aria-live="polite" hidden>
+        <div class="letter-topline"><span>✿ surat rahasia ✿</span><span>♡</span></div>
+        <div class="letter-body" id="letter-body"></div>
+        <div class="letter-footer"><span>ditulis dengan deg-degan</span><span>💌</span></div>
+      </article>
+      <button class="button button-primary next-button" id="to-question" type="button" hidden>Lanjut, aku mau nanya... <span>→</span></button>
+    </section>
+
+    <section class="page" id="page-question" aria-labelledby="question-title" hidden>
+      <div class="question-card card">
+        <div class="question-top"><span class="eyebrow">chapter 03 · pertanyaan penting</span><span class="question-stamp">no pressure<br>♡</span></div><div class="big-heart" aria-hidden="true">♡</div>
+        <p class="question-intro">Jadiii... aku mau nanya sesuatu nih...</p><h2 id="question-title">Would you like to be someone special in my life? <span>👉👈</span></h2>
+        <p class="question-sub">system error: hati pengirim tidak bisa berhenti memikirkan kamu.</p>
+        <div class="answer-buttons" id="answer-buttons"><button class="button button-primary" id="yes-button" type="button">MAUUU <span>💗</span></button><button class="button button-soft" id="no-button" type="button">ENGGAK <span>😝</span></button></div>
+        <p class="no-pressure">Dua-duanya valid kok. Jawab sejujurnya, ya ♡</p>
+        <div class="answer-result" id="answer-result" aria-live="polite" hidden><div class="result-emoji" id="result-emoji"></div><h3 id="result-title"></h3><p id="result-message"></p><button class="button button-primary" id="to-ending" type="button">Lanjut ke penutup <span>→</span></button></div>
+      </div><p class="achievement">✧ achievement unlocked: berhasil bikin seseorang salting ✧</p>
+    </section>
+    <section class="page" id="page-ending" aria-labelledby="ending-title" hidden>
+      <div class="ending-card card">
+        <div class="ending-confetti" aria-hidden="true">✿　♡　✦　🌷　✧</div><div class="wave-bunny" aria-hidden="true">🐰<span>👋</span></div><span class="eyebrow">chapter 04 · tamat, tapi gemes</span>
+        <h2 id="ending-title">Apapun jawaban kamu,<br>makasih udah mau baca<br>sampai sini! <span>♡</span></h2><div class="ending-divider"><span>✿</span><span>✧</span><span>♡</span></div>
+        <p class="from-line">From <span class="sender-name">[NAMA KAMU]</span> with love <span>💌</span></p><div class="date-chip">📅 <span class="special-date">[TANGGAL]</span></div>
+        <p class="ending-signoff" id="ending-signoff">[PESAN PENUTUP]</p><button class="button button-primary" id="replay-button" type="button">Baca Lagi <span>💗</span></button>
+        <p class="ending-footnote">file tersimpan di folder: <strong>hati-hati</strong> ♡</p>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div><div class="particle-layer" id="particle-layer" aria-hidden="true"></div>
+  <footer class="site-footer"><span>made with <b>♡</b> &amp; a little bit of delulu</span><span>for one human only</span></footer>
+</body>
+</html>
